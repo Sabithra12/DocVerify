@@ -1,0 +1,11 @@
+application.properties
+keys/
+*.key
+target/
+node_modules/
+dist/
+.idea/
+*.zip
+ai/dataset/
+ai/*.png
+__pycache__/
